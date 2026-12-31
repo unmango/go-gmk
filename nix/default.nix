@@ -6,6 +6,7 @@
   version,
 }:
 buildGoApplication {
+  enableParallelBuilding = true;
   pname = "go-gmk";
   inherit version;
 
